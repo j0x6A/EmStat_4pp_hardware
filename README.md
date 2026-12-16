@@ -19,5 +19,3 @@ This repository currently contains the editable EasyEDA Pro project export. It d
 ## License
 
 This project is distributed under the [BSD 3-Clause License](LICENSE).
-
-![EmStat 4PP](EmStat_4pp.png)
