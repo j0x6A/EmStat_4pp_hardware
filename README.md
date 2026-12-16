@@ -13,6 +13,11 @@ The `.epro2` file is an EasyEDA Pro project archive.
 
 This repository currently contains the editable EasyEDA Pro project export. It does not include separate manufacturing outputs such as Gerber files, a bill of materials (BOM), or pick-and-place data.
 
+## 3D Picture
+![EmStat 4PP](EmStat_4pp.png)
+
 ## License
 
 This project is distributed under the [BSD 3-Clause License](LICENSE).
+
+![EmStat 4PP](EmStat_4pp.png)
